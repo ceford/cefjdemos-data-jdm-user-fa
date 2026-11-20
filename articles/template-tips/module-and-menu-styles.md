@@ -47,7 +47,7 @@ Header Class روی `make-me-dark-green` تنظیم شده است. توجه کن
 در نام‌های class از خط تیره یا زیرخط استفاده کنید، اما فاصله‌ها نام‌های
 متفاوت class را از هم جدا می‌کنند.
 
-![فرم ویرایش ماژول ورود، زبانهٔ پیشرفته، با class سفارشی](../../../fa/images/template-tips/module-and-menu-styles/01-templates-edit-module-style.png)
+![فرم ویرایش ماژول ورود، زبانهٔ پیشرفته، با class سفارشی](../../../en/images/template-tips/module-and-menu-styles/01-templates-edit-module-style.png)
 
 عبارت‌های سبک زیر در فایل user.css استفاده می‌شوند:
 ```css
@@ -65,7 +65,7 @@ Header Class روی `make-me-dark-green` تنظیم شده است. توجه کن
 توجه کنید. نقطه نباید در فرم ورود اطلاعات ماژول استفاده شود.
 نتیجه در این مثال به‌صورت زیر است:
 
-![نمایش سایت از ماژول سفارشی‌سازی‌شده، همراه با ابزارهای توسعه‌دهنده](../../../fa/images/template-tips/module-and-menu-styles/02-templates-edit-module-style-result.png)
+![نمایش سایت از ماژول سفارشی‌سازی‌شده، همراه با ابزارهای توسعه‌دهنده](../../../en/images/template-tips/module-and-menu-styles/02-templates-edit-module-style-result.png)
 
 در پایین تصویر، پنل ابزارهای توسعه‌دهندهٔ مرورگر نمایش داده می‌شود که
 برچسب `<div>` دربرگیرندهٔ ماژول ورود در آن انتخاب شده است. می‌توانید ببینید که سبک
@@ -103,6 +103,6 @@ Header Class روی `make-me-dark-green` تنظیم شده است. توجه کن
 
 این class به برچسب body صفحه افزوده می‌شود:
 
-![نمایش سایت از صفحهٔ سفارشی‌سازی‌شده، همراه با ابزارهای توسعه‌دهنده](../../../fa/images/template-tips/module-and-menu-styles/03-templates-edit-page-class-result.png)
+![نمایش سایت از صفحهٔ سفارشی‌سازی‌شده، همراه با ابزارهای توسعه‌دهنده](../../../en/images/template-tips/module-and-menu-styles/03-templates-edit-page-class-result.png)
 
 *ترجمه‌شده توسط openai.com*

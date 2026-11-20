@@ -117,6 +117,6 @@ PHP را نصب نکرده باشید.
 اگر خطای ورود مانند نمونهٔ زیر دریافت کردید، فایل
 `administrator/cache/autoload_psr4.php` را حذف کنید.
 
-![صفحهٔ خطای ورود جوملا ۴](../../../fa/images/hosting-local/local-environment-setup/01-joomla-4-login-error-screen.png)
+![صفحهٔ خطای ورود جوملا ۴](../../../en/images/hosting-local/local-environment-setup/01-joomla-4-login-error-screen.png)
 
 *ترجمه‌شده توسط openai.com*

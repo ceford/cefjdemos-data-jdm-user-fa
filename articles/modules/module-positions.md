@@ -43,7 +43,7 @@ index.php قالب مورد استفاده قرار می‌گیرند. چندی�
 
 همچنین ممکن است نمودار موقعیت‌های ماژول زیر برایتان مفید باشد:
 
-![نمودار موقعیت‌های قالب Cassiopeia](../../../fa/images/modules/module-positions/03-cassiopeia-template-positions.png)
+![نمودار موقعیت‌های قالب Cassiopeia](../../../en/images/modules/module-positions/03-cassiopeia-template-positions.png)
 
 ## سایت‌های عملیاتی
 

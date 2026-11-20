@@ -51,11 +51,11 @@ Google از این واقعیت آگاه است که اطلاعاتی را که 
 
 برای شروع استفاده از یک بخش سفارشی، کافی است روی پیکان بالای صفحه کلیک کنید تا بخش‌های سفارشی موجود نمایش داده شوند (با کادر قرمز مشخص شده‌اند). اگر هیچ بخشی در دسترس ندارید، می‌توانید بخش سفارشی خود را ایجاد کنید یا بخش‌های موجود را از گالری Google Analytics وارد کنید (با کادر آبی مشخص شده‌اند).
 
-![بخش‌های سفارشی Google analytics](../../../fa/images/seo/monitoring-seo/01-seo-google-analytics-custom-segments.png)
+![بخش‌های سفارشی Google analytics](../../../en/images/seo/monitoring-seo/01-seo-google-analytics-custom-segments.png)
 
 پس از انتخاب بخش‌هایی که می‌خواهید استفاده کنید، روی اعمال کلیک کنید تا روی داده‌هایی که مشاهده می‌کنید اعمال شوند. در زیر می‌توانید فیلترهایی را ببینید که برای نمایش یک، دو، سه و سه+ کلمه کلیدی اعمال شده‌اند.
 
-![کلمات کلیدی بخش‌های سفارشی Google analytics](../../../fa/images/seo/monitoring-seo/02-seo-google-analytics-custom-segments-keywords.png)
+![کلمات کلیدی بخش‌های سفارشی Google analytics](../../../en/images/seo/monitoring-seo/02-seo-google-analytics-custom-segments-keywords.png)
 
 ### داشبوردها
 
@@ -71,7 +71,7 @@ Google از این واقعیت آگاه است که اطلاعاتی را که 
 
 برای شروع، کافی است بخش داشبوردها را در نمای Analytics خود باز کنید
 
-![داشببورد گوگل آنالیتیکس](../../../fa/images/seo/monitoring-seo/03-seo-google-anaytics-dashboard.png)
+![داشببورد گوگل آنالیتیکس](../../../en/images/seo/monitoring-seo/03-seo-google-anaytics-dashboard.png)
 
 ### گالری گوگل آنالیتیکس
 

@@ -25,7 +25,7 @@ rel="nofollow noreferrer noopener">Pingdom Tools</a> آزمایش‌هایی ا�
 کش، فشرده‌سازی و موارد مشابه مفید است تا ببینید این اقدامات چه تفاوتی
 در زمان بارگذاری ایجاد کرده‌اند.
 
-![زمان‌بندی صفحات سرعت سایت](../../../fa/images/performance/monitoring-site-speed/01-monitoring-site-speed.png)
+![زمان‌بندی صفحات سرعت سایت](../../../en/images/performance/monitoring-site-speed/01-monitoring-site-speed.png)
 
 ## نظارت بر سرعت بر اساس منطقه جغرافیایی
 
@@ -39,6 +39,6 @@ rel="nofollow noreferrer noopener">Pingdom Tools</a> آزمایش‌هایی ا�
 اگر این مشکل ادامه پیدا می‌کرد، بررسی بیشتر آن اهمیت داشت؛ به‌خصوص اگر
 آن منطقه جغرافیایی برای وب‌سایت شما مهم باشد.
 
-![زمان‌بندی صفحات سرعت سایت](../../../fa/images/performance/monitoring-site-speed/02-monitoring-site-speed-by-country.png)
+![زمان‌بندی صفحات سرعت سایت](../../../en/images/performance/monitoring-site-speed/02-monitoring-site-speed-by-country.png)
 
 *ترجمه‌شده توسط openai.com*

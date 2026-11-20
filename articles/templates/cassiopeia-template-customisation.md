@@ -17,7 +17,7 @@ Cassiopeia قالب سایت ارائه‌شده همراه با جوملا ۴ �
 تصویر زیر ظاهر یک سایت جوملا ۴ را با یک مطلب و چند گزینه منو که ایجاد
 شده‌اند نشان می‌دهد.
 
-![نمایش یک مطلب در Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/01-cassiopeia-customisation-article-view.png)
+![نمایش یک مطلب در Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/01-cassiopeia-customisation-article-view.png)
 
 ## قالب‌ها: ویرایش سبک
 
@@ -26,7 +26,7 @@ Cassiopeia قالب سایت ارائه‌شده همراه با جوملا ۴ �
 سبک، یعنی Cassiopeia - پیش‌فرض، انتخاب کنید. زبانه پیشرفته شامل تنظیماتی
 است که می‌توانید تغییر دهید:
 
-![زبانه پیشرفته ویرایش سبک Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/02-cassiopeia-customisation-edit-style.png)
+![زبانه پیشرفته ویرایش سبک Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/02-cassiopeia-customisation-edit-style.png)
 
 برای آزمایش گزینه‌ها، یک زبانه یا پنجره مرورگر را با رابط کاربری
 مدیریت و زبانه یا پنجره دومی را با رابط کاربری سایت باز کنید و پس از
@@ -63,7 +63,7 @@ Cassiopeia قالب سایت ارائه‌شده همراه با جوملا ۴ �
 - **همیشه در خدمت شما** اگر وجود داشته باشد، واژه‌های موجود در فیلد شعار
   با اندازه قلمی کوچک، در زیر تصویر لوگو یا نام برند نمایش داده می‌شوند.
 
-![برند Cassiopeia با شعار](../../../fa/images/templates/cassiopeia-template-customisation/03-cassiopeia-customisation-brand-with-tagline.png)
+![برند Cassiopeia با شعار](../../../en/images/templates/cassiopeia-template-customisation/03-cassiopeia-customisation-brand-with-tagline.png)
 
 ### طرح قلم
 
@@ -80,7 +80,7 @@ Cassiopeia قالب سایت ارائه‌شده همراه با جوملا ۴ �
   مانند دکمه ورود.
 - **جایگزین** رنگ پس‌زمینه زرشکی به‌جای آبی تیره.
 
-![طرح رنگ جایگزین Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/04-cassiopeia-customisation-alt-color-scheme.png)
+![طرح رنگ جایگزین Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/04-cassiopeia-customisation-alt-color-scheme.png)
 
 ### چیدمان
 
@@ -90,7 +90,7 @@ Cassiopeia قالب سایت ارائه‌شده همراه با جوملا ۴ �
 
 نمایش در یک دستگاه تلفن همراه با صفحه‌نمایش باریک:
 
-![نمای تلفن همراه Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/05-cassiopeia-customisation-mobile-view.png)
+![نمای تلفن همراه Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/05-cassiopeia-customisation-mobile-view.png)
 
 ### سربرگ چسبان
 
@@ -107,7 +107,7 @@ Cassiopeia قالب سایت ارائه‌شده همراه با جوملا ۴ �
   صفحه دکمه‌ای با علامت پیکان رو به بالا قرار می‌گیرد. آن را انتخاب کنید
   تا به بالای صفحه برگردید.
 
-![بازگشت به بالای Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/06-cassiopeia-customisation-back-to-top.png)
+![بازگشت به بالای Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/06-cassiopeia-customisation-back-to-top.png)
 
 ## موقعیت‌های قالب Cassiopeia
 
@@ -116,7 +116,7 @@ Cassiopeia قالب سایت ارائه‌شده همراه با جوملا ۴ �
 *bottom-a*، توصیفی هستند؛ اما تا زمانی که از آن‌ها استفاده نکنید، محل
 قرارگیری‌شان چندان واضح نیست. این تصویر باید کمک‌کننده باشد:
 
-![موقعیت‌های قالب Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/07-cassiopeia-template-positions.png)
+![موقعیت‌های قالب Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/07-cassiopeia-template-positions.png)
 
 موارد زیر را امتحان کنید:
 
@@ -141,7 +141,7 @@ Layout، پیمایش کنید. این فیلد یک فهرست کشویی با 
 از گزینه‌های --From Module-- موارد منوی فرزند را نشان نمی‌دهند، اما هر دو
 گزینه --From Cassiopeia Template-- آن‌ها را نمایش می‌دهند.
 
-![موقعیت‌های منوی Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/08-cassiopeia-customisation-menu-position.png)
+![موقعیت‌های منوی Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/08-cassiopeia-customisation-menu-position.png)
 
 پس **Collapsible** چه تفاوتی ایجاد می‌کند؟
 
@@ -175,7 +175,7 @@ Customise (Cassiopeia) باز شود.
 یک فایل *user.js* به پوشه *js* اضافه کنید. اگر بخواهید چند تغییر ساده در
 ظاهر سایت ایجاد کنید، این کار را انجام می‌دهید.
 
-![ویرایش فایل‌های Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/09-cassiopeia-customisation-edit-files.png)
+![ویرایش فایل‌های Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/09-cassiopeia-customisation-edit-files.png)
 
 توجه داشته باشید که در یک نصب جدید جوملا، هیچ فایل ***user.css*** در پوشه
 css وجود ندارد. این فایلی است که خودتان ایجاد می‌کنید تا بتوانید سبک‌های
@@ -226,7 +226,7 @@ Dummy H1 - بنابراین در فایل CSS یک نقطه وجود دارد، 
 خود را باز کنید؛ در این مثال از Firefox استفاده شده است؛ سپس برچسب header
 را انتخاب کنید.
 
-![ابزارهای توسعه‌دهنده Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/10-cassiopeia-customisation-developer-tools.png)
+![ابزارهای توسعه‌دهنده Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/10-cassiopeia-customisation-developer-tools.png)
 
 این کار سبک‌های استفاده‌شده را نشان می‌دهد. سبک container-header محلی است
 که در آن background-color و background-image تنظیم شده‌اند. این موارد
@@ -253,7 +253,7 @@ Dummy H1 - بنابراین در فایل CSS یک نقطه وجود دارد، 
 
 این پوسته سبزِ نهایی است:
 
-![پوسته سبز Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/11-cassiopeia-customisation-green-theme.png)
+![پوسته سبز Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/11-cassiopeia-customisation-green-theme.png)
 
 ### دسترس‌پذیری
 
@@ -276,7 +276,7 @@ Dummy H1 - بنابراین در فایل CSS یک نقطه وجود دارد، 
 
 این زبانهٔ Create Overrides است:
 
-![ایجاد بازنویسی‌های Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/12-cassiopeia-customisation-create-overrides.png)
+![ایجاد بازنویسی‌های Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/12-cassiopeia-customisation-create-overrides.png)
 
 اگر فقط در حال آزمایش هستید و واقعاً بازنویسی نمی‌خواهید، می‌توانید فرم ویرایش را
 با انتخاب *Close* ببندید، دکمهٔ Manage Folders را در نوار ابزار انتخاب کنید و
@@ -294,6 +294,6 @@ Dummy H1 - بنابراین در فایل CSS یک نقطه وجود دارد، 
 رنگ‌بندی و صفحات دیگر را با رنگ‌بندی دومی داشته باشید. قالب‌های فرزند در بخش دیگری
 پوشش داده شده‌اند. این تصویر ساختار فایل در یک قالب فرزند Cassiopeia را نشان می‌دهد:
 
-![فایل‌های قالب فرزند Cassiopeia](../../../fa/images/templates/cassiopeia-template-customisation/13-cassiopeia-customisation-child-template-files.png)
+![فایل‌های قالب فرزند Cassiopeia](../../../en/images/templates/cassiopeia-template-customisation/13-cassiopeia-customisation-child-template-files.png)
 
 *ترجمه‌شده توسط openai.com*

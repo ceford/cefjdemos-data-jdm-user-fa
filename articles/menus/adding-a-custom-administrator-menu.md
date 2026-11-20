@@ -80,13 +80,13 @@
 
 ## تصویر صفحه
 
-![انتخاب مؤلفه منوی سفارشی مدیر](../../../fa/images/menus/adding-a-custom-administrator-menu/01-menus-custom-administrator-menu.png)
+![انتخاب مؤلفه منوی سفارشی مدیر](../../../en/images/menus/adding-a-custom-administrator-menu/01-menus-custom-administrator-menu.png)
 
 ## نتیجه
 
 برای آزمایش، یک کاربر در گروه Branch برای خودتان ایجاد کنید. با آن کاربر وارد رابط مدیر شوید تا نتیجه را مشاهده کنید:
 
-![نتیجه منوی سفارشی مدیر](../../../fa/images/menus/adding-a-custom-administrator-menu/02-menus-custom-administrator-menu-result.png)
+![نتیجه منوی سفارشی مدیر](../../../en/images/menus/adding-a-custom-administrator-menu/02-menus-custom-administrator-menu-result.png)
 
 ## نکات
 

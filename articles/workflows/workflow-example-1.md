@@ -198,7 +198,7 @@
 - یک گردش کار و مرحله مقصد مناسب را انتخاب کنید.
 - دکمه **پردازش** را انتخاب کنید.
 
-![فهرست مقالات آرتور](../../../fa/images/workflows/workflow-example-1/10-example-1-backend-batch.png)
+![فهرست مقالات آرتور](../../../en/images/workflows/workflow-example-1/10-example-1-backend-batch.png)
 
 ### روش جایگزین
 

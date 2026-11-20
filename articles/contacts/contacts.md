@@ -94,13 +94,13 @@ House of Commons
 - Culture Committee
 ```
 
-![همه دسته‌ها در یک درخت دسته](../../../fa/images/contacts/contacts/02-contact-all-committees.png)
+![همه دسته‌ها در یک درخت دسته](../../../en/images/contacts/contacts/02-contact-all-committees.png)
 
 خط دوم هر ورودی از توضیحات دسته گرفته می‌شود.
 
 اگر یکی از پیوندهای کمیته را انتخاب کنید، صفحه کمیته ممکن است به شکل زیر باشد:
 
-![مخاطبین در یک دسته](../../../fa/images/contacts/contacts/03-contact-culture-committee.png)
+![مخاطبین در یک دسته](../../../en/images/contacts/contacts/03-contact-culture-committee.png)
 
 چیدمان کاملاً مطابق انتظار نیست. بهتر بود تصویر بندانگشتی هر فرد و چیدمان
 بهتری برای جزئیات گنجانده می‌شد. این کار را می‌توان با بازنویسی قالب انجام
@@ -111,7 +111,7 @@ House of Commons
 برای کمیته کسب‌وکار، یک گزینه منوی فهرست مخاطبین در یک دسته وجود دارد.
 این گزینه باعث می‌شود از چیدمان متفاوتی استفاده شود:
 
-![فهرست دسته مخاطبین](../../../fa/images/contacts/contacts/04-contact-category-list.png)
+![فهرست دسته مخاطبین](../../../en/images/contacts/contacts/04-contact-category-list.png)
 
 بهتر است، اما هنوز کاملاً درست نیست! برای کاهش سبک تصویر به یک بازنویسی
 سبکی نیاز بود. بار دیگر به نظر می‌رسد بازنویسی قالب می‌تواند مفید باشد.
@@ -120,7 +120,7 @@ House of Commons
 
 در این مثال، رؤسای همه کمیته‌ها به‌عنوان ویژه علامت‌گذاری شدند.
 
-![مخاطبین ویژه](../../../fa/images/contacts/contacts/05-contact-featured.png)
+![مخاطبین ویژه](../../../en/images/contacts/contacts/05-contact-featured.png)
 
 ## ترتیب مرتب‌سازی
 

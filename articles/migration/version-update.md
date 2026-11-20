@@ -35,12 +35,12 @@
 اگر پنل اعلان‌ها در داشبورد اصلی نمایش داده می‌شود، دکمه
 **x.y.z Available - Update Now!** را انتخاب کنید تا به مؤلفه به‌روزرسانی بروید.
 
-![اعلان به‌روزرسانی جوملا در داشبورد اصلی](../../../fa/images/migration/version-update/01-version-update-notification-home-dashboard.png)
+![اعلان به‌روزرسانی جوملا در داشبورد اصلی](../../../en/images/migration/version-update/01-version-update-notification-home-dashboard.png)
 
 همچنین برای دسترسی به مؤلفه به‌روزرسانی از منوی مدیریت، **سیستم** را انتخاب
 کنید تا از طریق **داشبورد سیستم** ادامه دهید.
 
-![اعلان به‌روزرسانی جوملا در داشبورد سیستم](../../../fa/images/migration/version-update/02-version-update-notification-system-dashboard.png)
+![اعلان به‌روزرسانی جوملا در داشبورد سیستم](../../../en/images/migration/version-update/02-version-update-notification-system-dashboard.png)
 
 داشبورد سیستم دارای یک *پنل به‌روزرسانی* است که شامل پیوندی به جوملاست و
 شماره نسخه به‌روزرسانی موجود را نمایش می‌دهد. پیوند **جوملا** را انتخاب کنید
@@ -56,7 +56,7 @@
 **توجه:** صفحه *بررسی پیش از به‌روزرسانی* در صورتی نمایش داده نمی‌شود که سایت
 روی نسخه **فرعی** فعلی باشد.
 
-![بررسی پیش از به‌روزرسانی جوملا](../../../fa/images/migration/version-update/03-version-update-pre-update-check.png)
+![بررسی پیش از به‌روزرسانی جوملا](../../../en/images/migration/version-update/03-version-update-pre-update-check.png)
 
 نتایج بررسی را با دقت مطالعه کنید و پیش از به‌روزرسانی، برای رفع هر مشکلی که
 مشخص شده است اقدام کنید. ممکن است لازم باشد پیش از به‌روزرسانی جوملا،
@@ -79,7 +79,7 @@
 
 ### تأیید به‌روزرسانی
 
-![صفحه شروع به‌روزرسانی](../../../fa/images/migration/version-update/04-version-update-start-update.png)
+![صفحه شروع به‌روزرسانی](../../../en/images/migration/version-update/04-version-update-start-update.png)
 
 برای تأیید اینکه از سایت نسخه پشتیبان تهیه کرده‌اید و سازگاری افزونه‌ها را
 بررسی کرده‌اید، کادر انتخاب را علامت بزنید و سپس روی **شروع به‌روزرسانی**
@@ -87,14 +87,14 @@
 
 ### پیشرفت به‌روزرسانی
 
-![صفحه پیشرفت به‌روزرسانی](../../../fa/images/migration/version-update/05-version-update-progress.png)
+![صفحه پیشرفت به‌روزرسانی](../../../en/images/migration/version-update/05-version-update-progress.png)
 
 پس از شروع به‌روزرسانی، هم‌زمان با به‌روزرسانی فایل‌های جوملا، نوار پیشرفت
 نمایش داده می‌شود.
 
 ### تکمیل
 
-![صفحه تکمیل به‌روزرسانی](../../../fa/images/migration/version-update/06-version-update-completion.png)
+![صفحه تکمیل به‌روزرسانی](../../../en/images/migration/version-update/06-version-update-completion.png)
 
 وقتی نوار پیشرفت به ۱۰۰٪ برسد، یک پیام سیستمی تأیید می‌کند که سایت شما
 به‌روزرسانی شده است و شماره نسخه را نمایش می‌دهد. شماره نسخه همچنین در
@@ -121,7 +121,7 @@
 از منوی نوار کناری، **سیستم** را انتخاب کنید تا به داشبورد سیستم هدایت شوید.
 این بخش نمایی کلی از وضعیت فعلی سایت جوملای شما ارائه می‌دهد.
 
-![داشبورد سیستم پس از به‌روزرسانی](../../../fa/images/migration/version-update/07-version-update-after-update.png)
+![داشبورد سیستم پس از به‌روزرسانی](../../../en/images/migration/version-update/07-version-update-after-update.png)
 
 در این مثال می‌بینیم که از زمان به‌روزرسانی، دو مورد وجود دارد که
 نیازمند توجه هستند. این موارد با برچسبی که شامل یک عدد است مشخص شده‌اند.
@@ -138,12 +138,12 @@
 به **سیستم → نگهداری → پایگاه داده** بروید. اگر پایگاه داده شما به‌روز باشد،
 باید صفحه‌ای مشابه صفحه زیر مشاهده کنید:
 
-![بررسی پایگاه داده پس از به‌روزرسانی بدون مشکل](../../../fa/images/migration/version-update/08-version-update-after-update-database-check-no-problems.png)
+![بررسی پایگاه داده پس از به‌روزرسانی بدون مشکل](../../../en/images/migration/version-update/08-version-update-after-update-database-check-no-problems.png)
 
 اگر پایگاه داده شما به‌روز نباشد، صفحه‌ای شامل مشکلات یافت‌شده، مشابه صفحه
 زیر، مشاهده خواهید کرد:
 
-![بررسی پایگاه داده پس از به‌روزرسانی همراه با مشکل](../../../fa/images/migration/version-update/09-version-update-after-update-database-check-problems.png)
+![بررسی پایگاه داده پس از به‌روزرسانی همراه با مشکل](../../../en/images/migration/version-update/09-version-update-after-update-database-check-problems.png)
 
 در این حالت، *نام* افزونه دارای مشکل را انتخاب کنید و سپس روی دکمه ساختار
 به‌روزرسانی در نوار ابزار کلیک کنید. جوملا پایگاه داده شما را برای اصلاح
@@ -161,7 +161,7 @@
 به **سیستم → کشف** بروید. سپس نماد کشف را
 در نوار ابزار انتخاب کنید. صفحه باید به‌صورت زیر نمایش داده شود:
 
-![صفحه کشف بدون افزونه‌ای برای نصب](../../../fa/images/migration/version-update/10-version-update-after-update-discover.png)
+![صفحه کشف بدون افزونه‌ای برای نصب](../../../en/images/migration/version-update/10-version-update-after-update-discover.png)
 
 در این صورت، مطمئن می‌شوید که هر افزونه جدیدی که هنگام به‌روزرسانی اضافه شده،
 به‌درستی در پایگاه داده نصب شده است.
@@ -169,7 +169,7 @@
 اگر افزونه‌هایی نصب‌نشده وجود داشته باشند، صفحه‌ای مشابه صفحه زیر
 نمایش داده خواهد شد:
 
-![صفحه کشف همراه با افزونه‌های کشف‌شده برای نصب](../../../fa/images/migration/version-update/11-version-update-after-update-discover-found.png)
+![صفحه کشف همراه با افزونه‌های کشف‌شده برای نصب](../../../en/images/migration/version-update/11-version-update-after-update-discover-found.png)
 
 در این حالت، کادرهای انتخاب را علامت بزنید و روی نماد نصب در نوار ابزار کلیک
 کنید. جوملا افزونه(ها) را نصب می‌کند و سپس صفحه‌ای را نمایش می‌دهد که در آن

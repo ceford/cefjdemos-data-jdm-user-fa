@@ -263,12 +263,12 @@ XAMPP Control Panel، می‌توانید با باز کردن مرورگر و �
 `http://localhost` آن را آزمایش کنید. باید صفحهٔ خوش‌آمدگویی XAMPP را
 مشابه تصویر زیر مشاهده کنید.
 
-![صفحهٔ شروع xampp](../../../fa/images/hosting-local/local-hosting-with-xampp/01-local-hosting-xampp.png)
+![صفحهٔ شروع xampp](../../../en/images/hosting-local/local-hosting-with-xampp/01-local-hosting-xampp.png)
 
 پیوندی با عنوان `phpinfo()` را در منوی بالایی انتخاب کنید. با این کار صفحه‌ای
 طولانی حاوی اطلاعات مربوط به پیکربندی PHP، مانند تصویر زیر، نمایش داده می‌شود.
 
-![صفحهٔ اطلاعات نسخهٔ php در xampp](../../../fa/images/hosting-local/local-hosting-with-xampp/02-local-hosting-xampp-php.png)
+![صفحهٔ اطلاعات نسخهٔ php در xampp](../../../en/images/hosting-local/local-hosting-with-xampp/02-local-hosting-xampp-php.png)
 
 در این مرحله XAMPP با موفقیت نصب شده است. به *Loaded
 Configuration File* توجه کنید. در بخش بعدی این فایل را برای پیکربندی

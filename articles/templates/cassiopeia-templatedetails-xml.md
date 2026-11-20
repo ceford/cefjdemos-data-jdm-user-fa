@@ -61,13 +61,13 @@
 در فهرست قالب‌های قالب‌ها: قالب‌ها (سایت)، همان‌طور که در زیر نشان داده شده،
 استفاده می‌شوند.
 
-![فهرست قالب‌های سایت](../../../fa/images/templates/cassiopeia-templatedetails-xml/01-templates-list.png)
+![فهرست قالب‌های سایت](../../../en/images/templates/cassiopeia-templatedetails-xml/01-templates-list.png)
 
 توضیحات شامل یک کلید زبان است، نه رشته متنی واقعی توضیحات. این کلید هنگام اجرا
 با متنی که از یک فایل زبان دریافت می‌شود جایگزین خواهد شد. فایل‌های زبان در بخش
 زبان `templateDetails.xml` تعریف می‌شوند.
 
-![فرم ویرایش سبک قالب‌ها](../../../fa/images/templates/cassiopeia-templatedetails-xml/02-templates-edit-style.png)
+![فرم ویرایش سبک قالب‌ها](../../../en/images/templates/cassiopeia-templatedetails-xml/02-templates-edit-style.png)
 
 ### پوشه‌ها و فایل‌ها
 
@@ -97,7 +97,7 @@
 این همان الگویی است که در تمام قالب‌های مدرن جوملا 4 و 5 مشاهده می‌شود. ساختار
 آن را می‌توان در فرم قالب‌ها: سفارشی‌سازی (Cassiopeia) مشاهده کرد:
 
-![صفحه سفارشی‌سازی قالب‌ها برای Cassiopeia](../../../fa/images/templates/cassiopeia-templatedetails-xml/03-templates-customise-cassiopeia.png)
+![صفحه سفارشی‌سازی قالب‌ها برای Cassiopeia](../../../en/images/templates/cassiopeia-templatedetails-xml/03-templates-customise-cassiopeia.png)
 
 ### موقعیت‌های ماژول
 
@@ -137,7 +137,7 @@ Cassiopeia به اندازه کافی موقعیت قالب دارد! اگر ف�
 می‌توان به یک موقعیت اختصاص داد و در صفحه فهرست ماژول‌ها مرتب کرد. موقعیت‌های
 موجود:
 
-![نمودار موقعیت‌های قالب Cassiopeia](../../../fa/images/templates/cassiopeia-templatedetails-xml/04-cassiopeia-template-positions.png)
+![نمودار موقعیت‌های قالب Cassiopeia](../../../en/images/templates/cassiopeia-templatedetails-xml/04-cassiopeia-template-positions.png)
 
 همچنین می‌توانید موقعیت‌های ماژول را در هر قالبی مشاهده کنید: از مسیر
 **سیستم → قالب‌های سایت**، دکمه گزینه‌ها را در نوار ابزار انتخاب کنید.
@@ -147,7 +147,7 @@ Cassiopeia به اندازه کافی موقعیت قالب دارد! اگر ف�
 اضافه کنید). جوملا همه موقعیت‌های قالب موجود، حتی موقعیت‌هایی را که استفاده
 نشده‌اند، نمایش خواهد داد:
 
-![موقعیت‌های قالب Cassiopeia](../../../fa/images/templates/cassiopeia-templatedetails-xml/05-templates-template-positions-by-tp.png)
+![موقعیت‌های قالب Cassiopeia](../../../en/images/templates/cassiopeia-templatedetails-xml/05-templates-template-positions-by-tp.png)
 
 ### زبان‌ها
 
@@ -176,7 +176,7 @@ site/language/en-GB/ ذخیره می‌شوند. زبان‌های دیگر نی
 Cassiopeia به مدیر اجازه می‌دهد برند را تغییر دهد، یک لوگو اضافه کند،
 یک طرح قلم انتخاب کند و موارد بیشتری را تنظیم نماید.
 
-![فرم ویرایش سبک قالب، زبانهٔ پیشرفته](../../../fa/images/templates/cassiopeia-templatedetails-xml/06-templates-edit-style-advanced.png)
+![فرم ویرایش سبک قالب، زبانهٔ پیشرفته](../../../en/images/templates/cassiopeia-templatedetails-xml/06-templates-edit-style-advanced.png)
 
 گزینه‌های قالب درون ساختاری تعریف می‌شوند که فیلدهایی را در مجموعه‌فیلدها
 ایجاد می‌کند. هر مجموعه‌فیلد به‌صورت یک زبانه در فرم ویرایش نمایش داده می‌شود. این

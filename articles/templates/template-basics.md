@@ -23,7 +23,7 @@ CSS برای سبک‌دهی به محتواست. اغلب فایل‌های ا�
 ویژگی‌های سایت، مانند پیوندها و دکمه‌ها، نیز وجود دارند. تصویر زیر
 پوشه‌ها و فایل‌های قالب Cassiopeia را در یک نصب جدید جوملا ۴ نشان می‌دهد:
 
-![صفحه سفارشی‌سازی قالب‌های Cassiopeia](../../../fa/images/templates/template-basics/01-templates-customise-cassiopeia.png)
+![صفحه سفارشی‌سازی قالب‌های Cassiopeia](../../../en/images/templates/template-basics/01-templates-customise-cassiopeia.png)
 
 توجه کنید که فایل‌های php در پوشه site /templates و فایل‌های رسانه‌ای
 در پوشه site /media قرار دارند.
@@ -35,7 +35,7 @@ CSS برای سبک‌دهی به محتواست. اغلب فایل‌های ا�
 سمت راست محتوای اصلی نمایش داده شود، تعریف می‌کند. تصویر زیر
 موقعیت‌های موجود در Cassiopeia را نشان می‌دهد:
 
-![نمودار موقعیت‌های قالب](../../../fa/images/templates/template-basics/02-cassiopeia-template-positions.png)
+![نمودار موقعیت‌های قالب](../../../en/images/templates/template-basics/02-cassiopeia-template-positions.png)
 
 همچنین می‌توانید موقعیت‌های قالب را در هر قالبی مشاهده کنید؛ برای این
 کار، گزینه Preview Module Positions را در فرم Template: Options روی
@@ -74,7 +74,7 @@ user.css ایجادشده را در فرم Edit انتخاب کنید و چند 
 نیازهای خود تغییر دهید. تصویر زیر فرم Template:
 Customise Create Overrides را نشان می‌دهد:
 
-![بازنویسی‌های قالب](../../../fa/images/templates/template-basics/03-cassiopeia-customisation-create-overrides.png)
+![بازنویسی‌های قالب](../../../en/images/templates/template-basics/03-cassiopeia-customisation-create-overrides.png)
 
 Cassiopeia از قبل تعدادی بازنویسی نصب‌شده دارد. ممکن است این موضوع
 مشکل‌ساز به نظر برسد. اگر هر یک از فایل‌های پیش‌فرض Cassiopeia را

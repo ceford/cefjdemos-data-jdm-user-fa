@@ -14,7 +14,7 @@
 هنگامی که وارد سرویس میزبانی cPanel خود می‌شوید، باید صفحه‌ای مشابه
 صفحهٔ زیر را ببینید:
 
-![کنترل پنل میزبانی cPanel](../../../fa/images/hosting/cpanel-hosting/01-cpanel-hosting.png)
+![کنترل پنل میزبانی cPanel](../../../en/images/hosting/cpanel-hosting/01-cpanel-hosting.png)
 
 ### راه‌اندازی پایگاه داده
 
@@ -50,7 +50,7 @@ Privileges* را علامت بزنید و سپس روی دکمهٔ *Make Changes
 دیگری از جوملا را در آنجا قرار دهید. تصویر زیر چنین ساختاری را با دو وب‌سایت
 جوملا نشان می‌دهد.
 
-![مدیر فایل میزبانی cPanel](../../../fa/images/hosting/cpanel-hosting/02-cpanel-file-manager.png)
+![مدیر فایل میزبانی cPanel](../../../en/images/hosting/cpanel-hosting/02-cpanel-file-manager.png)
 
 پس از تصمیم‌گیری دربارهٔ ساختار، پوشهٔ انتخابی جوملا را در File Manager انتخاب
 کنید و روی دکمهٔ Upload کلیک کنید. در فرم بارگذاری، فایل فشردهٔ کد منبع جوملا را

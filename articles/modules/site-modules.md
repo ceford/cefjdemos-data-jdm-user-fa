@@ -31,7 +31,7 @@
 مورد استفاده تعریف شده است. تصویر زیر طرحی شماتیک از قالب
 Cassiopeia را نشان می‌دهد:
 
-![نمودار موقعیت‌های قالب Cassiopeia](../../../fa/images/modules/site-modules/01-cassiopeia-template-positions.png)
+![نمودار موقعیت‌های قالب Cassiopeia](../../../en/images/modules/site-modules/01-cassiopeia-template-positions.png)
 
 فهرست زیر نیز موقعیت‌های موجود ماژول را بر اساس نام نشان می‌دهد:
 

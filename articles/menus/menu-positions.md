@@ -19,7 +19,7 @@
 
 برای مرجع، قالب Cassiopeia دارای موقعیت‌های زیر است:
 
-![موقعیت‌های قالب Cassiopeia](../../../fa/images/menus/menu-positions/02-cassiopeia-template-positions.png)
+![موقعیت‌های قالب Cassiopeia](../../../en/images/menus/menu-positions/02-cassiopeia-template-positions.png)
 
 ## تغییر یک موقعیت
 

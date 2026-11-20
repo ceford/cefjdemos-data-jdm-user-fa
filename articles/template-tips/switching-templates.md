@@ -21,7 +21,7 @@
 - از منوی مدیر، **سیستم → پنل قالب‌ها → سبک‌های قالب سایت** را انتخاب کنید.
 - یکی از دکمه‌های ستون پیش‌فرض را انتخاب کنید.
 
-![صفحه فهرست سبک‌های قالب سایت](../../../fa/images/template-tips/switching-templates/01-switch-templates-styles-list.png)
+![صفحه فهرست سبک‌های قالب سایت](../../../en/images/template-tips/switching-templates/01-switch-templates-styles-list.png)
 
 سایت خود را بررسی کنید تا مطمئن شوید همه صفحات از قالب پیش‌فرض استفاده می‌کنند.
 
@@ -38,7 +38,7 @@
 - گزینه‌های منوی موردنظر را به‌صورت جداگانه انتخاب کنید یا همه گزینه‌های یک منو را فعال کنید.
 - ذخیره کنید
 
-![صفحه ویرایش سبک قالب، زبانه انتساب منو](../../../fa/images/template-tips/switching-templates/02-switch-templates-styles-edit-style-menu-assignment.png)
+![صفحه ویرایش سبک قالب، زبانه انتساب منو](../../../en/images/template-tips/switching-templates/02-switch-templates-styles-edit-style-menu-assignment.png)
 
 در این مثال، همه گزینه‌های منو در منوی `Main Menu Testing` انتخاب شده‌اند. به سایت خود بازگردید و هر یک از گزینه‌های منو را که باید از قالب انتخاب‌شده استفاده کند، انتخاب کنید.
 
@@ -51,7 +51,7 @@
 - در فیلد **سبک قالب**، سبک قالب موردنظر را انتخاب کنید.
 - ذخیره کنید
 
-![فرم ویرایش گزینه منوها با نمایش انتخاب سبک](../../../fa/images/template-tips/switching-templates/03-switch-templates-styles-edit-menu-style.png)
+![فرم ویرایش گزینه منوها با نمایش انتخاب سبک](../../../en/images/template-tips/switching-templates/03-switch-templates-styles-edit-menu-style.png)
 
 به سایت خود بازگردید و گزینه منوی تغییر‌یافته را انتخاب کنید تا بررسی کنید که با سبک قالب انتخاب‌شده نمایش داده می‌شود.
 

@@ -31,7 +31,7 @@ Package Manager را انتخاب کنید. از شما رمز عبور خواس
 دیگری فهرستی از بسته‌های اضافی موردنیاز برای پشتیبانی از apache نشان می‌دهد.
 گزینه `Mark` را انتخاب کنید:
 
-![مدیر بسته synaptic](../../../fa/images/hosting-local/local-hosting-on-linux/01-synaptic-package-manager-gui.png)
+![مدیر بسته synaptic](../../../en/images/hosting-local/local-hosting-on-linux/01-synaptic-package-manager-gui.png)
 
 دکمه `Apply` را در نوار ابزار بالا و سپس دکمه `Apply` را در پنجره گفت‌وگوی
 Summary انتخاب کنید. Apache نصب و پیکربندی می‌شود و فرایند با یک
@@ -41,7 +41,7 @@ Summary انتخاب کنید. Apache نصب و پیکربندی می‌شود �
 مینت، مرورگر پیش‌فرض Firefox است، و **localhost** را در نوار نشانی وارد کنید.
 باید صفحه پیش‌فرض Ubuntu Apache2 را ببینید:
 
-![صفحه پیش‌فرض apache](../../../fa/images/hosting-local/local-hosting-on-linux/02-apache-default-page.png)
+![صفحه پیش‌فرض apache](../../../en/images/hosting-local/local-hosting-on-linux/02-apache-default-page.png)
 
 این صفحه حاوی اطلاعات مفیدی درباره محل قرارگیری فایل‌هاست که ممکن است بعداً
 به‌سادگی در دسترس نباشد؛ بنابراین شاید بخواهید این صفحه را روی کاغذ یا در یک

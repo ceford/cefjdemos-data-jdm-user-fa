@@ -114,6 +114,6 @@ siteroot/language/overrides ذخیره خواهند شد.
 
 در نهایت، بررسی کنید که ترجمه اعمال شده باشد.
 
-![نتیجه بازنویسی در فرم ورود سایت](../../../fa/images/languages/language-overrides/02-language-overrides-custom-logout.png)
+![نتیجه بازنویسی در فرم ورود سایت](../../../en/images/languages/language-overrides/02-language-overrides-custom-logout.png)
 
 *ترجمه‌شده توسط openai.com*

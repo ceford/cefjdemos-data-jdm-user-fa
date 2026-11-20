@@ -36,7 +36,7 @@
 2.  پیوند *نصب جدید* را در نمای کلی جوملا! انتخاب کنید.
 3.  جزئیات مختلف را وارد کرده و ارسال کنید. برای هر مرحله، انتخاب گزینهٔ ارسال را ادامه دهید!
 
-![فرم نصب جوملا در فانتستیکو](../../../fa/images/hosting/auto-installer-installation/01-auto-installer-fantastico.jpg)
+![فرم نصب جوملا در فانتستیکو](../../../en/images/hosting/auto-installer-installation/01-auto-installer-fantastico.jpg)
 
 ## سافتاکیولوس
 
@@ -47,7 +47,7 @@
     موجود در جوملا وجود خواهد داشت.
 4.  پس از تکمیل جزئیات، گزینهٔ ارسال را انتخاب کنید.
 
-![فرم نصب جوملا در سافتاکیولوس](../../../fa/images/hosting/auto-installer-installation/02-auto-installer-softaculous.jpg)
+![فرم نصب جوملا در سافتاکیولوس](../../../en/images/hosting/auto-installer-installation/02-auto-installer-softaculous.jpg)
 
 نصب و به‌روزرسانی با استفاده از نصب‌کننده‌های خودکار واقعاً سریع است.
 

@@ -23,7 +23,7 @@
 
 تصویر زیر بخش نخست گزارش PageSpeed Insights را نشان می‌دهد:
 
-![گزارش PageSpeed Insights](../../../fa/images/performance/page-analysis/01-performance-pagespeed-insights.png)
+![گزارش PageSpeed Insights](../../../en/images/performance/page-analysis/01-performance-pagespeed-insights.png)
 
 ## بهبودهای عملکرد
 

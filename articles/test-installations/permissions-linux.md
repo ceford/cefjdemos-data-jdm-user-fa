@@ -32,11 +32,11 @@
 
 بسته به ابزاری که استفاده می‌کنید، باید چیزی شبیه تصویر زیر از بخشی از سیستم فایل ریشه جوملا را که در cPanel دیده می‌شود مشاهده کنید:
 
-![بررسی مجوزها در cpanel](../../../fa/images/test-installations/permissions-linux/01-verifying-permissions-cpanel.png)
+![بررسی مجوزها در cpanel](../../../en/images/test-installations/permissions-linux/01-verifying-permissions-cpanel.png)
 
 مجوزها در سمت راست و پس از یک صفر قرار دارند تا نشان دهند که اعداد هشت‌هشتی هستند. باید فرمی برای تغییر مجوزهای یک یا چند مورد انتخاب‌شده وجود داشته باشد:
 
-![تغییر مجوزها در cpanel](../../../fa/images/test-installations/permissions-linux/02-verifying-permissions-cpanel-change.png)
+![تغییر مجوزها در cpanel](../../../en/images/test-installations/permissions-linux/02-verifying-permissions-cpanel-change.png)
 
 در یک پنجره ترمینال، مجوزهای فایل و پوشه به‌جای عدد، به‌صورت گروه‌هایی از حروف نمایش داده می‌شوند (حرف `d` ابتدایی نشان می‌دهد که مورد مربوطه یک شاخه است):
 

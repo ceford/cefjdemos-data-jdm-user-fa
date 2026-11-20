@@ -131,7 +131,7 @@
 
 این دو افزونه در فرم ثبت‌نام کاربر، مانند تصویر زیر، نمایش داده می‌شوند:
 
-![نمای رضایت‌های حریم خصوصی در سایت](../../../fa/images/privacy/privacy-setup/03-privacy-consents-site.png)
+![نمای رضایت‌های حریم خصوصی در سایت](../../../en/images/privacy/privacy-setup/03-privacy-consents-site.png)
 
 ## گزینه منو: درخواست اطلاعات حریم خصوصی
 

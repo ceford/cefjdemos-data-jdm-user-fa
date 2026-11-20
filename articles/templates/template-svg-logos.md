@@ -26,7 +26,7 @@ Inkscape یک برنامه متن‌باز و چندسکویی برای گراف
 و آماده ایجاد یک لوگوی برند SVG خواهید بود. تصویر زیر Inkscape را در میانه
 فرایند ایجاد یک لوگوی SVG جدید نشان می‌دهد.
 
-![ایجاد لوگو در inkscape](../../../fa/images/templates/template-svg-logos/01-templates-svg-logos-inkscape.png)
+![ایجاد لوگو در inkscape](../../../en/images/templates/template-svg-logos/01-templates-svg-logos-inkscape.png)
 
 ## دستورالعمل‌ها
 
@@ -74,6 +74,6 @@ Inkscape یک برنامه متن‌باز و چندسکویی برای گراف
     استفاده کنید
 27. صفحه سایت خود را ذخیره و بازخوانی کنید
 
-![نتیجه ایجاد لوگو در inkscape](../../../fa/images/templates/template-svg-logos/02-templates-svg-logos-inkscape-result.png)
+![نتیجه ایجاد لوگو در inkscape](../../../en/images/templates/template-svg-logos/02-templates-svg-logos-inkscape-result.png)
 
 *ترجمه‌شده توسط openai.com*

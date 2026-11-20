@@ -17,7 +17,7 @@
 
 کار را با انتخاب **سیستم → قالب‌ها → قالب‌های سایت** در منوی مدیریت آغاز کنید و سپس گزینه جزئیات و فایل‌های Cassiopeia را انتخاب کنید. با این کار فرم «قالب‌ها: سفارشی‌سازی (Cassiopeia)» باز می‌شود:
 
-![زبانه سایت سفارشی‌سازی قالب Cassiopeia](../../../fa/images/templates/template-overrides/01-templates-customise-cassiopeia.png)
+![زبانه سایت سفارشی‌سازی قالب Cassiopeia](../../../en/images/templates/template-overrides/01-templates-customise-cassiopeia.png)
 
 **مهم:** هیچ‌یک از فایل‌های ارائه‌شده به‌عنوان بخشی از قالب Cassiopeia را ویرایش نکنید. در به‌روزرسانی بعدی جوملا ممکن است این فایل‌ها بازنویسی شوند و ویرایش‌های شما از بین بروند.
 
@@ -27,7 +27,7 @@
 
 زبانه ایجاد بازنویسی‌ها را انتخاب کنید تا فهرست ماژول‌ها، کامپوننت‌ها، افزونه‌ها و layoutهایی را ببینید که می‌توانید برایشان بازنویسی ایجاد کنید:
 
-![زبانه بازنویسی‌های سفارشی‌سازی قالب Cassiopeia](../../../fa/images/templates/template-overrides/02-cassiopeia-customisation-create-overrides.png)
+![زبانه بازنویسی‌های سفارشی‌سازی قالب Cassiopeia](../../../en/images/templates/template-overrides/02-cassiopeia-customisation-create-overrides.png)
 
 گزینه mod_login را انتخاب کنید. فایل‌های php قالب mod_login در پوشه html کپی می‌شوند و به زبانه ویرایشگر بازگردانده می‌شوید. پوشه‌های html و mod_login را باز کنید. فایل‌های default.php و default_logout.php را خواهید دید.
 
@@ -39,7 +39,7 @@
 
 در زبانه ویرایشگر، فایل default_logout.php را انتخاب کنید. به دکمه‌های بالا سمت راست توجه کنید: نمایش فایل اصلی و نمایش تفاوت‌ها. برای تصویر زیر، گزینه دوم روی بله تنظیم شده است تا چند خط کد افزوده‌شده در نزدیکی ابتدای فایل نشان داده شود. این خطوط کد زمان منقضی شدن نشست کاربر را پس از بارگذاری صفحه حاوی فرم خروج محاسبه می‌کنند.
 
-![زبانه بازنویسی‌های سفارشی‌سازی قالب Cassiopeia](../../../fa/images/templates/template-overrides/03-cassiopeia-customisation-edit-logout-override.png)
+![زبانه بازنویسی‌های سفارشی‌سازی قالب Cassiopeia](../../../en/images/templates/template-overrides/03-cassiopeia-customisation-edit-logout-override.png)
 
 ناحیه تفاوت‌ها، خطوط افزوده‌شده را با پس‌زمینه سبز و خطوط حذف‌شده را با پس‌زمینه قرمز نشان می‌دهد. در این مورد هیچ خط حذف‌شده‌ای وجود ندارد. کد در اینجا نمایش داده شده است تا در صورت تمایل بتوانید آن را کپی کرده و خودتان امتحان کنید.
 
@@ -63,7 +63,7 @@ Your session will expire at <br><?php echo $endTime; ?>
 
 صفحه سایت حاوی فرم خروج را ذخیره و دوباره بارگذاری کنید.
 
-![زبانه بازنویسی‌های سفارشی‌سازی قالب Cassiopeia](../../../fa/images/templates/template-overrides/04-cassiopeia-customisation-logout-override-result.png)
+![زبانه بازنویسی‌های سفارشی‌سازی قالب Cassiopeia](../../../en/images/templates/template-overrides/04-cassiopeia-customisation-logout-override-result.png)
 
 اکنون باید ببینید که فرم خروج هر بار با بارگذاری مجدد صفحه تغییر می‌کند. اما اگر نظرتان تغییر کند چه؟ یا اگر برای گروه‌های کاربری مختلف گزینه‌های متفاوتی داشته باشید؟ به Layoutها خوش آمدید؛ موضوع مقاله‌ای جداگانه.
 
@@ -71,7 +71,7 @@ Your session will expire at <br><?php echo $endTime; ?>
 
 از زبانه ایجاد بازنویسی‌ها در فرم «قالب‌ها: سفارشی‌سازی (Cassiopeia)» برای ایجاد هر یک از عناصر خروجی جوملا استفاده می‌شود که امکان ایجاد بازنویسی برای آن‌ها وجود دارد. نام پوشه‌های بازنویسی معمولاً با com\_، mod\_ یا plg\_ آغاز می‌شود. توجه کنید که بخش دوم نام پوشه بازنویسی افزونه، گروه افزونه را نشان می‌دهد. در اینجا نمونه‌ای از مجموعه پوشه‌های بازنویسی را می‌بینید:
 
-![زبانه بازنویسی‌های سفارشی‌سازی قالب Cassiopeia](../../../fa/images/templates/template-overrides/05-templates-customise-example-override-folder.png)
+![زبانه بازنویسی‌های سفارشی‌سازی قالب Cassiopeia](../../../en/images/templates/template-overrides/05-templates-customise-example-override-folder.png)
 
 ## بازنویسی‌های طرح‌بندی
 

@@ -38,7 +38,7 @@ Cassiopeia روی آن‌ها تأثیر نخواهد گذاشت.
 شروع فایرفاکس را نشان می‌دهد که برخی از مکان‌های موردعلاقهٔ کاربر در آن
 نمایش داده شده‌اند:
 
-![نمونه‌هایی از فاویکون‌ها در صفحهٔ شروع فایرفاکس](../../../fa/images/templates/favicons/01-favicons-firefox-start-collection.png)
+![نمونه‌هایی از فاویکون‌ها در صفحهٔ شروع فایرفاکس](../../../en/images/templates/favicons/01-favicons-firefox-start-collection.png)
 
 همهٔ مرورگرهای مدرن از نمادهای SVG پشتیبانی می‌کنند، بنابراین باید ایجاد
 یک نماد SVG را در اولویت قرار دهید.
@@ -52,7 +52,7 @@ SVG سرواژهٔ عبارت Scalable Vector Graphics به معنای گراف�
 خط‌ها توسط ویرایشگر متن ایجاد شده‌اند و در فایل وجود ندارند. خط‌های طولانی
 منحنی‌ها را نشان می‌دهند و برای نمایش در اینجا کوتاه شده‌اند.
 
-![محتوای متنی فاویکون جوملا](../../../fa/images/templates/favicons/02-favicons-joomla-favicon-svg-text.png)
+![محتوای متنی فاویکون جوملا](../../../en/images/templates/favicons/02-favicons-joomla-favicon-svg-text.png)
 
 برای ایجاد یک فایل SVG باید از برنامه‌ای مناسب مانند Inkscape استفاده
 کنید. برنامه‌های گرافیک شطرنجی مانند Photoshop یا The GIMP
@@ -88,7 +88,7 @@ Windows کار می‌کند. برای بارگیری نسخه‌ای متناس
 وب‌سایت Inkscape (inkscape.org) بروید. تصاویر زیر صفحهٔ Inkscape را
 در میانهٔ انجام دستورالعمل‌های زیر نشان می‌دهند.
 
-![Inkscape با فاویکون در حال آماده‌سازی](../../../fa/images/templates/favicons/03-favicons-inkscape-favicon.png)
+![Inkscape با فاویکون در حال آماده‌سازی](../../../en/images/templates/favicons/03-favicons-inkscape-favicon.png)
 
 ### ایجاد یک SVG
 

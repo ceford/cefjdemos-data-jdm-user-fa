@@ -122,7 +122,7 @@
   در پایگاه داده جست‌وجو کرده و رکوردها را از آنجا حذف کنید. در اینجا نمونه‌ای
   از تصویر صفحه نمایش داده شده است:
 
-![حذف با phpmyadmin در گردش‌کار حریم خصوصی](../../../fa/images/privacy/privacy-workflow/06-privacy-workflow-delete-with-phpmyadmin.png)
+![حذف با phpmyadmin در گردش‌کار حریم خصوصی](../../../en/images/privacy/privacy-workflow/06-privacy-workflow-delete-with-phpmyadmin.png)
 
 ## منابع بیشتر
 

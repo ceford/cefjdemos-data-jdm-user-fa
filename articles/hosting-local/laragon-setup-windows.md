@@ -34,7 +34,7 @@ MySQL و آخرین نسخه‌های PHP) را از همان ابتدا شام�
 صفحه هشدار آبی‌رنگی نمایش دهد. این امر طبیعی است؛ کافی است روی **اطلاعات بیشتر**
 کلیک کنید و سپس روی دکمه **به هر حال اجرا شود** که در پایین ظاهر می‌شود کلیک کنید.
 
-![هشدار محافظت‌شده تنظیمات لارگون در ویندوز](../../../fa/images/hosting-local/laragon-setup-windows/01-laragon-setup-windows-protected-warning.png)
+![هشدار محافظت‌شده تنظیمات لارگون در ویندوز](../../../en/images/hosting-local/laragon-setup-windows/01-laragon-setup-windows-protected-warning.png)
 
 مراحل جادوگر نصب را طی کنید. تنظیمات پیش‌فرض کاملاً مناسب هستند،
 اما به این دو مورد مهم توجه داشته باشید:
@@ -46,7 +46,7 @@ MySQL و آخرین نسخه‌های PHP) را از همان ابتدا شام�
     علامت خورده باشد. این قابلیت به سایت محلی جوملای شما یک نشانی مرتب
     (مانند `http://myjoomla.test`) به‌جای یک نشانی IP خام می‌دهد.
 
-![گزینه‌های تنظیمات لارگون](../../../fa/images/hosting-local/laragon-setup-windows/02-laragon-setup-options.jpg)
+![گزینه‌های تنظیمات لارگون](../../../en/images/hosting-local/laragon-setup-windows/02-laragon-setup-options.jpg)
 
 پس از پایان نصب، رایانه خود را راه‌اندازی مجدد کنید. (جادوگر نصب
 از شما می‌خواهد همین کار را انجام دهید)
@@ -78,7 +78,7 @@ Server**، **MySQL** و **Mailpit** درخواست دسترسی به شبکه م
 پایین سمت راست صفحه مشاهده خواهید کرد که می‌گوید:
 **«لارگون از قبل در حال اجراست!»**
 
-![اعلان از قبل در حال اجرای تنظیمات لارگون](../../../fa/images/hosting-local/laragon-setup-windows/03-laragon-setup-already-running-notice.png)
+![اعلان از قبل در حال اجرای تنظیمات لارگون](../../../en/images/hosting-local/laragon-setup-windows/03-laragon-setup-already-running-notice.png)
 
 **دام:** اگر برای بستن این هشدار کوچک زردرنگ روی «X» کلیک کنید،
 پنجره اصلی لارگون نیز ناپدید می‌شود و دیگر کاملاً نمی‌توانید به پنل
@@ -108,12 +108,12 @@ Server**، **MySQL** و **Mailpit** درخواست دسترسی به شبکه م
 
 1.  پنجره اصلی **License Key** روی رابط Laragon ظاهر می‌شود. روی متن
     **Close** یا علامت «X» کلیک کنید.<br>
-    ![پنجره کلید مجوز تنظیمات لارگون](../../../fa/images/hosting-local/laragon-setup-windows/04-laragon-setup-license-key-window.png)
+    ![پنجره کلید مجوز تنظیمات لارگون](../../../en/images/hosting-local/laragon-setup-windows/04-laragon-setup-license-key-window.png)
 
 2.  بلافاصله پس از بستن آن، یک پنجره بازشوی دوم با عنوان **Warning**
     ظاهر می‌شود و به شما یادآوری می‌کند که Laragon بدون مجوز در حال اجرا
     است. روی **OK** یا علامت «X» کلیک کنید.<br>
-    ![هشدار نداشتن مجوز در تنظیمات لارگون](../../../fa/images/hosting-local/laragon-setup-windows/05-laragon-setup-no-license-warning.png)
+    ![هشدار نداشتن مجوز در تنظیمات لارگون](../../../en/images/hosting-local/laragon-setup-windows/05-laragon-setup-no-license-warning.png)
 
 3.  پس از بستن هشدار دوم، ممکن است Laragon مرورگر وب شما را به‌طور خودکار
     باز کند و شما را به `https://laragon.org/key` هدایت کند. می‌توانید آن
@@ -149,7 +149,7 @@ Laragon شامل یک مدیر پایگاه داده داخلی به نام Heid
     دیگری برای MySQL (مانند XAMPP یا MySQL Workbench) در پس‌زمینه در حال
     اجراست و دسترسی Laragon به درگاه پایگاه داده (درگاه 3306) را مسدود
     کرده است.<br>
-    ![عیب‌یابی دسترسی در تنظیمات لارگون](../../../fa/images/hosting-local/laragon-setup-windows/06-laragon-setup-troubleshooting.jpg)
+    ![عیب‌یابی دسترسی در تنظیمات لارگون](../../../en/images/hosting-local/laragon-setup-windows/06-laragon-setup-troubleshooting.jpg)
 
     **راه‌حل:**
     1.  کلید Windows را فشار دهید، عبارت **Services** را تایپ کنید و کلید
@@ -196,7 +196,7 @@ Laragon شامل یک مدیر پایگاه داده داخلی به نام Heid
 - **بسته از پیش ساخته‌شده PR:** همچنین، اگر در حال آزمایش یک PR خاص در
   GitHub هستید، به پایین صفحه PR بروید، روی **Show all checks** کلیک کنید و
   به دنبال پیوند **Download Prebuilt packages** بگردید.
-  ![پیوند بسته از پیش ساخته‌شده در راه‌اندازی لارگون](../../../fa/images/hosting-local/laragon-setup-windows/07-laragon-setup-prebuilt-package-link.png)
+  ![پیوند بسته از پیش ساخته‌شده در راه‌اندازی لارگون](../../../en/images/hosting-local/laragon-setup-windows/07-laragon-setup-prebuilt-package-link.png)
 
 **روش ۳: برای مشارکت در کد هسته** اگر قصد دارید کد بنویسید و Pull Requestهای
 خود را ارسال کنید، به کد منبع خام و کامپایل‌نشده نیاز دارید.
@@ -235,7 +235,7 @@ Laragon شامل یک مدیر پایگاه داده داخلی به نام Heid
     URLهای `.test` مستقل و تمیز اجرا می‌کند و از درهم‌ریختن کد و پایگاه‌های
     داده شما جلوگیری می‌کند!
     <br>
-    ![پوشه‌های پروژه در راه‌اندازی لارگون](../../../fa/images/hosting-local/laragon-setup-windows/08-laragon-setup-project-folders.png)
+    ![پوشه‌های پروژه در راه‌اندازی لارگون](../../../en/images/hosting-local/laragon-setup-windows/08-laragon-setup-project-folders.png)
 
 ## اجرای نصب‌کننده جوملا
 
@@ -269,7 +269,7 @@ Laragon شامل یک مدیر پایگاه داده داخلی به نام Heid
     - **گذرواژه:** *\[این قسمت را کاملاً خالی بگذارید\]*
     - **نام پایگاه‌داده:** همان نام دقیقی که پیش‌تر در HeidiSQL وارد
       کردید (برای مثال، `joomla_dev`).
-    ![تنظیمات پایگاه‌داده نصب‌کننده جوملا در لارگون](../../../fa/images/hosting-local/laragon-setup-windows/09-laragon-setup-joomla-installer-database.png)
+    ![تنظیمات پایگاه‌داده نصب‌کننده جوملا در لارگون](../../../en/images/hosting-local/laragon-setup-windows/09-laragon-setup-joomla-installer-database.png)
 
 6.  روی **Install Joomla** کلیک کنید.
 

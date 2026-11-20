@@ -32,7 +32,7 @@
 - در Windows، گزینه «Use WSL 2 instead of Hyper-V» را فعال نگه دارید - این کار باعث سریع‌تر شدن فرایندها می‌شود
 - Docker Desktop را باز کنید و صبر کنید تا در گوشه پایین سمت چپ، وضعیت سبز **Engine running** نمایش داده شود.
 
-![Docker Desktop](../../../fa/images/hosting-local/docker-setup/01-docker-setup-desktop.png)
+![Docker Desktop](../../../en/images/hosting-local/docker-setup/01-docker-setup-desktop.png)
 
 همین.
 
@@ -91,18 +91,18 @@
 اینترنت شما ممکن است یک یا دو دقیقه طول بکشد. پس از آن، همان‌طور که در زیر
 می‌بینید، هر بار اجرای بعدی تقریباً فوری خواهد بود.
 
-![خروجی آغاز docker در ترمینال](../../../fa/images/hosting-local/docker-setup/02-docker-setup-terminal-transcript.png)
+![خروجی آغاز docker در ترمینال](../../../en/images/hosting-local/docker-setup/02-docker-setup-terminal-transcript.png)
 
 ### نصب‌کننده Joomla
 
 مرورگر خود را باز کنید و به `http://localhost:8080` بروید. باید صفحه
 نصب Joomla را مشاهده کنید.
 
-![راه‌اندازی سایت در نصب‌کننده Joomla؛ نام سایت](../../../fa/images/hosting-local/docker-setup/03-docker-setup-joomla-installer-sitename.png)
+![راه‌اندازی سایت در نصب‌کننده Joomla؛ نام سایت](../../../en/images/hosting-local/docker-setup/03-docker-setup-joomla-installer-sitename.png)
 
 در صفحه اول، نام سایت و اطلاعات مدیر را وارد کنید.
 
-![اطلاعات ورود در نصب‌کننده Joomla](../../../fa/images/hosting-local/docker-setup/04-docker-setup-joomla-installer-login-data.png)
+![اطلاعات ورود در نصب‌کننده Joomla](../../../en/images/hosting-local/docker-setup/04-docker-setup-joomla-installer-login-data.png)
 
 وقتی به صفحه **پیکربندی پایگاه داده** رسیدید، بیشتر افراد در این قسمت
 دچار مشکل می‌شوند:
@@ -118,7 +118,7 @@
 - **گذرواژه:** `joomlapass`
 - **نام پایگاه داده:** `joomladb`
 
-![راه‌اندازی پایگاه داده در نصب‌کننده Joomla](../../../fa/images/hosting-local/docker-setup/05-docker-setup-joomla-installer-database-config.png)
+![راه‌اندازی پایگاه داده در نصب‌کننده Joomla](../../../en/images/hosting-local/docker-setup/05-docker-setup-joomla-installer-database-config.png)
 
 مراحل را ادامه دهید، نصب را به پایان برسانید و کار تمام است.
 
@@ -159,7 +159,7 @@ services:
 
 دفعه بعد که `docker compose up -d` را اجرا کنید، Docker به‌طور خودکار پوشه‌ای با نام `site_joomla` درست در کنار فایل compose شما ایجاد می‌کند. تمام هسته جوملا، شامل داشبورد مدیریت، کامپوننت‌ها و قالب‌ها، در آن پوشه کپی خواهد شد.
 
-![مرورگر فایل IDE برای نصب جوملا در Docker](../../../fa/images/hosting-local/docker-setup/06-docker-setup-ide-explorer.png)
+![مرورگر فایل IDE برای نصب جوملا در Docker](../../../en/images/hosting-local/docker-setup/06-docker-setup-ide-explorer.png)
 
 هر تغییری که در فایل‌های آن پوشه روی رایانه‌تان ایجاد کنید، فوراً داخل کانتینر در حال اجرا به‌روزرسانی خواهد شد! اکنون کاملاً برای توسعه محلی آماده هستید.
 

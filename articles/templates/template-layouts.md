@@ -106,7 +106,7 @@ Your session will expire at <br><?php echo $endTime; ?>
 **-- از ماژول -- / پیش‌فرض** و
 **-- از قالب cassiopeia -- / expires** امکان انتخاب خواهید داشت.
 
-![ماژول ورود که طرح‌بندی‌های جایگزین را نشان می‌دهد](../../../fa/images/templates/template-layouts/01-layouts-module-login.png)
+![ماژول ورود که طرح‌بندی‌های جایگزین را نشان می‌دهد](../../../en/images/templates/template-layouts/01-layouts-module-login.png)
 
 یکی از روش‌هایی که می‌توانید از این قابلیت استفاده کنید، داشتن دو فرم
 ورود است؛ یکی با دسترسی عمومی و دیگری با دسترسی کاربران ارشد. در مورد
@@ -132,11 +132,11 @@ Your session will expire at <br><?php echo $endTime; ?>
   متن می‌تواند **ورود / خروج با زمان انقضا** باشد.
 - روی Save and Close کلیک کنید و به فرم ماژول ورود برگردید.
 
-![فرم ویرایش رونویسی‌های زبان](../../../fa/images/templates/template-layouts/02-layouts-language-override-form.png)
+![فرم ویرایش رونویسی‌های زبان](../../../en/images/templates/template-layouts/02-layouts-language-override-form.png)
 
 فیلد فرم انتخاب چیدمان ماژول با ترجمه **expires**:
 
-![انتخاب چیدمان‌های جایگزین ماژول](../../../fa/images/templates/template-layouts/03-layouts-example-translated.png)
+![انتخاب چیدمان‌های جایگزین ماژول](../../../en/images/templates/template-layouts/03-layouts-example-translated.png)
 
 ## چیدمان‌های جایگزین مؤلفه
 
@@ -153,14 +153,14 @@ Your session will expire at <br><?php echo $endTime; ?>
 مؤلفه تنظیم کنید. برای مثال، در پنجره Article: Options، پارامتر
 *Choose a Layout* همان‌طور که در زیر نشان داده شده وجود دارد:
 
-![فرم گزینه‌های مقالات با فهرست چیدمان‌های جایگزین](../../../fa/images/templates/template-layouts/04-layouts-articles-options.png)
+![فرم گزینه‌های مقالات با فهرست چیدمان‌های جایگزین](../../../en/images/templates/template-layouts/04-layouts-articles-options.png)
 
 مانند چیدمان‌های ماژول، چیدمان‌های مؤلفه به‌عنوان گزینه‌های پارامتر
 در صفحه ویرایش مؤلفه مربوطه نمایش داده می‌شوند. برای مثال، برای یک
 مقاله، پارامتر در زبانه Articles: Edit Options همان‌طور که در زیر
 نشان داده شده نمایش داده می‌شود.
 
-![فرم ویرایش مقاله با نمایش فهرست چیدمان‌های جایگزین](../../../fa/images/templates/template-layouts/05-layout-article-edit.png)
+![فرم ویرایش مقاله با نمایش فهرست چیدمان‌های جایگزین](../../../en/images/templates/template-layouts/05-layout-article-edit.png)
 
 مانند سایر پارامترها، تنظیم Use Global از تنظیم موجود در پارامتر
 Options استفاده می‌کند. تنظیم From Component's Default از چیدمان پیش‌فرض
@@ -201,13 +201,13 @@ Options استفاده می‌کند. تنظیم From Component's Default از �
 مؤلفه تنظیم کنید. در زیر نمونه‌ای از فرم Contacts: Options / Category
 آمده است:
 
-![فرم گزینه‌های مؤلفه تماس‌ها با نمایش چیدمان‌های جایگزین](../../../fa/images/templates/template-layouts/06-layouts-contacts-options.png)
+![فرم گزینه‌های مؤلفه تماس‌ها با نمایش چیدمان‌های جایگزین](../../../en/images/templates/template-layouts/06-layouts-contacts-options.png)
 
 چیدمان‌های جایگزین دسته‌بندی هنگام افزودن یا ویرایش یک دسته‌بندی در
 فرم Component: Edit Category / Options، همان‌طور که در زیر نشان داده
 شده است، نمایش داده می‌شوند.
 
-![فرم گزینه‌های مؤلفه تماس‌ها با نمایش چیدمان‌های جایگزین](../../../fa/images/templates/template-layouts/07-layouts-contacts-category-options.png)
+![فرم گزینه‌های مؤلفه تماس‌ها با نمایش چیدمان‌های جایگزین](../../../en/images/templates/template-layouts/07-layouts-contacts-category-options.png)
 
 چیدمان‌های جایگزین دسته‌بندی را می‌توان برای مقالات، بنرها، تماس‌ها و
 فیدهای خبری استفاده کرد.
@@ -229,7 +229,7 @@ Articles: Options، زیر عنوان «From Component» ظاهر می‌شود.
 فهرست یا طرح‌بندی‌های الگوی جایگزین را به‌عنوان طرح‌بندی پیش‌فرض دسته‌بندی،
 به‌صورت سراسری یا هنگام ویرایش یک دسته‌بندی مقالهٔ منفرد، فراهم می‌کنند.
 
-![فرم گزینه‌های مؤلفهٔ مخاطبین که طرح‌بندی‌های جایگزین را نشان می‌دهد](../../../fa/images/templates/template-layouts/08-layouts-articles-options-category.png)
+![فرم گزینه‌های مؤلفهٔ مخاطبین که طرح‌بندی‌های جایگزین را نشان می‌دهد](../../../en/images/templates/template-layouts/08-layouts-articles-options-category.png)
 
 این بدان معناست که مانند سایر گزینه‌های طرح‌بندی، می‌توانید تعیین کنید
 پیوندهای دسته‌بندی مقاله از طرح‌بندی وبلاگ یا فهرست استفاده کنند. درک این
@@ -256,7 +256,7 @@ Articles: Options، زیر عنوان «From Component» ظاهر می‌شود.
 گزینه‌های منوی جایگزین هنگام انتخاب نوع گزینهٔ منو، همان‌طور که در زیر
 نشان داده شده است، ظاهر می‌شوند.
 
-![فهرست انتخاب گزینهٔ منو](../../../fa/images/templates/template-layouts/09-layouts-menu-blog-menu-creation.png)
+![فهرست انتخاب گزینهٔ منو](../../../en/images/templates/template-layouts/09-layouts-menu-blog-menu-creation.png)
 
 گزینه‌های منوی جایگزین مانند گزینه‌های منوی استاندارد استفاده می‌شوند و
 عمل می‌کنند. از آنجا که این گزینه‌ها از قبل بر اساس طرح‌بندی‌های سفارشی

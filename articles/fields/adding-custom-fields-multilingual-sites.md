@@ -57,7 +57,7 @@ COM_CONTACT_CUSTOM_FIELD_FAVOURITE_CAR_DESCRIPTION="گاهی به‌عنوان �
 
 تصویر زیر نمونه‌ای از ایجاد بازنویسی برای یک ثابت زبانی آلمانی را نشان می‌دهد.
 
-![ایجاد بازنویسی به زبان آلمانی](../../../fa/images/fields/adding-custom-fields-multilingual-sites/01-fields-overrides-creation-de.png)
+![ایجاد بازنویسی به زبان آلمانی](../../../en/images/fields/adding-custom-fields-multilingual-sites/01-fields-overrides-creation-de.png)
 
 ## تعریف گروه فیلد
 
@@ -87,11 +87,11 @@ COM_CONTACT_CUSTOM_FIELD_FAVOURITE_CAR_DESCRIPTION="گاهی به‌عنوان �
 
 با انتخاب زبان انگلیسی پیش از ورود مدیر، فرم ورود دادهٔ مخاطب باید شامل زبانه‌ای با نام انگلیسی گروه فیلد شما باشد و فیلدهای آن گروه نیز دارای مقادیر انگلیسی باشند.
 
-![ورود داده به زبان انگلیسی](../../../fa/images/fields/adding-custom-fields-multilingual-sites/02-fields-overrides-entry.png)
+![ورود داده به زبان انگلیسی](../../../en/images/fields/adding-custom-fields-multilingual-sites/02-fields-overrides-entry.png)
 
 با انتخاب زبان آلمانی پیش از ورود مدیر، باید ترجمه‌های آلمانی ثابت‌های زبان خود را مشاهده کنید:
 
-![ورود داده به زبان آلمانی](../../../fa/images/fields/adding-custom-fields-multilingual-sites/03-fields-overrides-entry-de.png)
+![ورود داده به زبان آلمانی](../../../en/images/fields/adding-custom-fields-multilingual-sites/03-fields-overrides-entry-de.png)
 
 نکته: ترجمه‌شده توسط translate.google.co.uk!
 
@@ -99,10 +99,10 @@ COM_CONTACT_CUSTOM_FIELD_FAVOURITE_CAR_DESCRIPTION="گاهی به‌عنوان �
 
 به زبان انگلیسی:
 
-![نمایش داده به زبان انگلیسی](../../../fa/images/fields/adding-custom-fields-multilingual-sites/04-fields-overrides-display.png)
+![نمایش داده به زبان انگلیسی](../../../en/images/fields/adding-custom-fields-multilingual-sites/04-fields-overrides-display.png)
 
 و به زبان آلمانی:
 
-![نمایش داده به زبان آلمانی](../../../fa/images/fields/adding-custom-fields-multilingual-sites/05-fields-overrides-display-de.png)
+![نمایش داده به زبان آلمانی](../../../en/images/fields/adding-custom-fields-multilingual-sites/05-fields-overrides-display-de.png)
 
 *ترجمه‌شده توسط openai.com*

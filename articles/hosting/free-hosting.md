@@ -17,7 +17,7 @@ joomla.com نام دامنه‌ای است که به افراد اجازه می�
 
 ### گام ۱: وارد کردن نام مناسب برای زیر‌دامنه
 
-![صفحهٔ آغاز Launch Joomla](../../../fa/images/hosting/free-hosting/01-free-hosting-launch.png)
+![صفحهٔ آغاز Launch Joomla](../../../en/images/hosting/free-hosting/01-free-hosting-launch.png)
 
 احتمالاً نام‌های Alice و Bob قبلاً گرفته شده‌اند، اما می‌توانید هر نامی را که تایپ و به خاطر سپردن آن آسان است انتخاب کنید.
 
@@ -25,13 +25,13 @@ joomla.com نام دامنه‌ای است که به افراد اجازه می�
 
 از آنجا که این یک نصب جدید است، بهتر است جدیدترین نسخهٔ پایدار را انتخاب کنید.
 
-![کادر گفت‌وگوی انتخاب نسخه در Launch Joomla](../../../fa/images/hosting/free-hosting/02-free-hosting-select-version.png)
+![کادر گفت‌وگوی انتخاب نسخه در Launch Joomla](../../../en/images/hosting/free-hosting/02-free-hosting-select-version.png)
 
 ### گام ۳: ایجاد حساب کاربری
 
 اطلاعات شخصی خود را وارد کرده و دکمهٔ Register را انتخاب کنید.
 
-![کادر گفت‌وگوی اطلاعات شخصی Launch Joomla](../../../fa/images/hosting/free-hosting/03-free-hosting-personal-details.png)
+![کادر گفت‌وگوی اطلاعات شخصی Launch Joomla](../../../en/images/hosting/free-hosting/03-free-hosting-personal-details.png)
 
 #### نکات
 
@@ -48,13 +48,13 @@ joomla.com نام دامنه‌ای است که به افراد اجازه می�
 
 ### گام ۵: تأیید حساب کاربری
 
-![کادر گفت‌وگوی تأیید حساب Launch Joomla](../../../fa/images/hosting/free-hosting/04-free-hosting-verify-account.png)
+![کادر گفت‌وگوی تأیید حساب Launch Joomla](../../../en/images/hosting/free-hosting/04-free-hosting-verify-account.png)
 
 برای تکمیل فرایند از رمز استفاده کنید؛ سپس به پنل کنترل CloudAccess.net (CCP) وارد خواهید شد.
 
 ### گام ۶: پنل کنترل CloudAccess.net
 
-![پنل کنترل دسترسی ابری Launch Joomla](../../../fa/images/hosting/free-hosting/05-free-hosting-cloud-access-control-panel.png)
+![پنل کنترل دسترسی ابری Launch Joomla](../../../en/images/hosting/free-hosting/05-free-hosting-cloud-access-control-panel.png)
 
 همچنین ایمیلی حاوی اطلاعات ورود به سایت رایگان خود دریافت خواهید کرد. ممکن است چند دقیقه طول بکشد تا سایت رایگان جوملای شما در دسترس قرار گیرد. اگر با مشکلی روبه‌رو شدید، یک تیکت جدید در CPP باز کنید تا تیم پشتیبانی هر مورد لازم را برطرف کند.
 
@@ -70,7 +70,7 @@ joomla.com نام دامنه‌ای است که به افراد اجازه می�
 
 جوملا تقریباً به‌طور کامل از صفحات مدیریت آن اداره می‌شود. بااین‌حال، هر از گاهی دسترسی به ابزارهای سیستمی برای حل مشکلات مفید است. برای دسترسی به این ابزارها، دکمهٔ Manage را در صفحهٔ Your Products در CPP انتخاب کنید.
 
-![ابزارهای CPP دسترسی ابری Launch Joomla](../../../fa/images/hosting/free-hosting/06-free-hosting-cpp-manage.png)
+![ابزارهای CPP دسترسی ابری Launch Joomla](../../../en/images/hosting/free-hosting/06-free-hosting-cpp-manage.png)
 
 ### phpMyAdmin
 
@@ -92,7 +92,7 @@ phpMyAdmin ابزاری است که برای کار مستقیم با پایگا
 
 آزمایش در یک پروژه متن‌باز مانند جوملا اهمیت دارد، زیرا برای انتشارهای آینده تضمین کیفیت فراهم می‌کند. می‌توانید با نصب افزونه Joomla Patchtester](https://github.com/joomla-extensions/patchtester/releases) در سایت رایگان جوملای خود، به آزمایش قابلیت‌های جدید و رفع اشکال‌ها کمک کنید. برای آزمایش‌کننده شدن به مهارت خاصی نیاز نیست! اگر تاکنون درخواست‌های pull را آزمایش نکرده‌اید، مستندات جوملا همه [آموزش‌های موردنیاز شما را ارائه می‌کند. پس بخشی از این فرایند باشید و از امروز آزمایش جوملا را آغاز کنید.
 
-![راه‌اندازی ابزارهای cpp دسترسی به ابر جوملا](../../../fa/images/hosting/free-hosting/07-free-hosting-patch-tester.png)
+![راه‌اندازی ابزارهای cpp دسترسی به ابر جوملا](../../../en/images/hosting/free-hosting/07-free-hosting-patch-tester.png)
 
 نکات مهم: به یک حساب GitHub و یک توکن GitHub نیاز خواهید داشت. امکان آزمایش درخواست‌های pull شامل تغییرات CSS و JavaScript که به تغییرات منابع NPM نیاز دارند، وجود ندارد.
 

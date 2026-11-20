@@ -23,7 +23,7 @@
 
 داده‌های نمونهٔ Cassiopeia با استفاده از نوع گزینه منوی **مقالات ویژه**، صفحه‌ای اصلی ایجاد می‌کند. این صفحه با ظاهری که در تصویر زیر می‌بینید چیدمان شده است (برای تهیهٔ تصویر بهتر، تغییرات جزئی در برخی مقالات ایجاد شده است).
 
-![صفحه اصلی با استفاده از cassiopeia و داده‌های نمونه](../../../fa/images/template-tips/home-page-in-different-style/01-templates-home-page-style-cassiopeia-sample-data.png)
+![صفحه اصلی با استفاده از cassiopeia و داده‌های نمونه](../../../en/images/template-tips/home-page-in-different-style/01-templates-home-page-style-cassiopeia-sample-data.png)
 
 چیدمان به این شکل ایجاد شده است:
 
@@ -31,11 +31,11 @@
 
 تصویر بزرگ زیر نوار منو، در یک ماژول سفارشی با نام Image قرار دارد که به موقعیت banner در قالب Cassiopeia اختصاص داده شده است.
 
-![ماژول سفارشی استفاده‌شده در سبک داده‌های نمونه](../../../fa/images/template-tips/home-page-in-different-style/02-templates-home-page-style-custom-module-image.png)
+![ماژول سفارشی استفاده‌شده در سبک داده‌های نمونه](../../../en/images/template-tips/home-page-in-different-style/02-templates-home-page-style-custom-module-image.png)
 
 در زبانهٔ تخصیص منو، ماژول فقط به Home اختصاص داده شده است:
 
-![زبانهٔ تخصیص منوی ماژول سفارشی](../../../fa/images/template-tips/home-page-in-different-style/03-templates-home-page-style-custom-module-menu-assignment.png)
+![زبانهٔ تخصیص منوی ماژول سفارشی](../../../en/images/template-tips/home-page-in-different-style/03-templates-home-page-style-custom-module-menu-assignment.png)
 
 تصویر پس‌زمینه در زبانهٔ Options فرم ویرایش Modules: Custom انتخاب شده است.
 
@@ -54,7 +54,7 @@
 
 زیر تصویر بزرگ، سه کادر کوچک قرار دارد که هرکدام شامل یک تصویر و متنی در زیر آن هستند. این کادرها با استفاده از یک ماژول Articles - Newsflash در موقعیت top-a قالب ایجاد شده‌اند. ماژول برای نمایش ۳ مورد تنظیم شده است. تخصیص منوی آن فقط Home است. در زبانهٔ Advanced، گزینهٔ Layout روی horizontal و گزینهٔ Module Style روی noCard تنظیم شده است.
 
-![ماژول خبر فوری](../../../fa/images/template-tips/home-page-in-different-style/04-templates-home-page-style-newsflash-module-image.png)
+![ماژول خبر فوری](../../../en/images/template-tips/home-page-in-different-style/04-templates-home-page-style-newsflash-module-image.png)
 
 توضیح نحوهٔ ایجاد صفحه اصلی داده‌های نمونهٔ Cassiopeia به پایان رسید.
 

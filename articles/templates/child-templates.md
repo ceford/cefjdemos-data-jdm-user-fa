@@ -30,7 +30,7 @@
 - فرم گفت‌وگوی پنجره‌ای قالب فرزند را تکمیل کنید و دکمه ایجاد قالب
   فرزند را انتخاب کنید:
 
-![فرم ایجاد قالب فرزند در پنجره](../../../fa/images/templates/child-templates/01-child-templates-create-green.png)
+![فرم ایجاد قالب فرزند در پنجره](../../../en/images/templates/child-templates/01-child-templates-create-green.png)
 
 به نظر می‌رسد انتخاب Cassiopeia - Default در فیلد سبک‌های قالب اضافی
 ضروری نیست (آیا این یک اشکال است؟).
@@ -53,7 +53,7 @@ templateDetails.xml. در صورت تمایل می‌توانید این فای�
 - نوع فایل `.css` را انتخاب کنید.
 - دکمه *ایجاد* را انتخاب کنید.
 
-![فرم ایجاد user css برای قالب فرزند](../../../fa/images/templates/child-templates/02-child-templates-create-green-user-css.png)
+![فرم ایجاد user css برای قالب فرزند](../../../en/images/templates/child-templates/02-child-templates-create-green-user-css.png)
 
 فایل user.css خالی است و آماده است تا سبک‌های سفارشی خود را در آن
 وارد کنید. برای شروع پوسته سبز، موارد زیر را وارد کنید:
@@ -111,7 +111,7 @@ user.css بازگردید.
 - از فیلد فرم *سبک قالب*، گزینه *cassiopeia_manual - Default* را
   انتخاب کنید.
 
-![فرم ویرایش گزینه منوی قالب فرزند](../../../fa/images/templates/child-templates/03-child-templates-create-green-menu-item.png)
+![فرم ویرایش گزینه منوی قالب فرزند](../../../en/images/templates/child-templates/03-child-templates-create-green-menu-item.png)
 
 - برای اهداف تصویر زیر، طرح‌بندی وبلاگ روی مقادیر زیر تنظیم شده است:
   مطالب اصلی: ۰، مطالب مقدمه: ۳ و جهت ستون‌های متعدد: افقی.
@@ -120,7 +120,7 @@ user.css بازگردید.
 
 - در صفحه اصلی سایت خود، گزینه منوی تازه ایجادشده را انتخاب کنید.
 
-![سایت با نمایش قالب پوسته سبز سفارشی](../../../fa/images/templates/child-templates/04-child-templates-green-site-result.png)
+![سایت با نمایش قالب پوسته سبز سفارشی](../../../en/images/templates/child-templates/04-child-templates-green-site-result.png)
 
 ### ویرایش سبک
 

@@ -151,7 +151,7 @@ GitHub موجود است. همان‌طور که از نام آن پیداست،
 هنگامی که صفحه‌ای حاوی ماژول دارای اشکال را باز می‌کنید، یک ردیابی پشته
 مشاهده خواهید کرد که نشان می‌دهد خطا در کجا ایجاد شده است.
 
-![vscode stack trace](../../../fa/images/test-installations/visual-studio-code-primer/01-vscode-primer-stack-trace.png)
+![vscode stack trace](../../../en/images/test-installations/visual-studio-code-primer/01-vscode-primer-stack-trace.png)
 
 گاهی خطای کدنویسی در نخستین خط ردیابی پشته قرار دارد.
 در غیر این صورت، اگر خطا در کد کتابخانه ایجاد شده باشد، برای مثال در اثر
@@ -164,7 +164,7 @@ GitHub موجود است. همان‌طور که از نام آن پیداست،
 پوشه‌ای استفاده کنید که شامل نسخهٔ محلی کد افزونهٔ *mod_debugme* است.
 باید چیزی مشابه تصویر زیر مشاهده کنید:
 
-![vscode folder view](../../../fa/images/test-installations/visual-studio-code-primer/02-vscode-primer-screen.png)
+![vscode folder view](../../../en/images/test-installations/visual-studio-code-primer/02-vscode-primer-screen.png)
 
 ممکن است بتوانید مشکل را فقط با خواندن کد تشخیص دهید. در مورد خطای
 *Class "DebugHelper" not found* مشاهده خواهید کرد که یک دستور
@@ -382,7 +382,7 @@ pathMappings واقعی در سایت خود جایگزین کنید. مورد s
 
 وقتی همه‌چیز اصلاح شود، ممکن است این را ببینید:
 
-![نمای سایت ماژول اشکال‌زدایی‌شده در vscode](../../../fa/images/test-installations/visual-studio-code-primer/03-vscode-primer-debugme-fixed.png)
+![نمای سایت ماژول اشکال‌زدایی‌شده در vscode](../../../en/images/test-installations/visual-studio-code-primer/03-vscode-primer-debugme-fixed.png)
 
 روزهای کیک؟
 
